@@ -1,0 +1,13 @@
+# derleme çıktıları
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# programın çalışırken ürettiği dosyalar
+planar_adimlar.txt
+
+# editör
+.vscode/
+.vs/
